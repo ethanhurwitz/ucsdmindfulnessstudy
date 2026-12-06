@@ -315,7 +315,8 @@ var isrcUtils = {
         var dataToServer = {
           'id': isrcUtils.data.uid,
           'experimenter': 'Ethan',
-          'experimentName': 'kwg_meditation_v2',
+          // 'experimentName': 'kwg_meditation_v2',
+		  'experimentName': 'USD_EC_KWG',
           'curData': JSON.stringify(curData)
         };
 
@@ -323,7 +324,7 @@ var isrcUtils = {
             console.log("done saving")
             };
           
-      $.post("https://bradylab.ucsd.edu/turk/save.php",
+      $.post("https://hurwitz.ucsd.edu/save.php",
     //   $.post("http://localhost:8000/save.php",
           dataToServer,
           FunctionWhenDoneSaving
